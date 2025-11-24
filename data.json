@@ -1,0 +1,182 @@
+[
+    {
+        "nome": "Paysandu",
+        "descricao": "O Paysandu Sport Club é um dos clubes de futebol mais tradicionais e vitoriosos da região Norte do Brasil",
+        "ano": 1914,
+        "link": "https://www.paysandu.com.br/clube/historia"
+    },
+    {
+        "nome": "Remo",
+        "descricao": "O Clube do Remo, é um dos clubes de futebol com a maior torcida da amazonia",
+        "ano": 1911,
+        "link": "https://www.clubedoremo.com.br/historia.php"
+    },
+    {
+        "nome": "Tuna Luso Brasileira",
+        "descricao": "Tradicionalmente, a Tuna é a terceira força do futebol paraense e o primeiro clube da Região Norte a conquistar um título nacional, a Série B de 1985",
+        "ano": 1903,
+        "link": "https://www.tunalusobrasileira.com.br/nossa-historia"
+    },
+    {
+        "nome": "Águia de Marabá",
+        "descricao": "Fundado como Águia Esporte Clube, o clube de Marabá se profissionalizou em 1999 e é uma força importante do sudeste paraense",
+        "ano": 1982,
+        "link": "https://www.aguiademaraba.com.br"
+    },
+    {
+        "nome": "Castanhal",
+        "descricao": "Conhecido como Japiim, o Castanhal Esporte Clube foi fundado em 1924, antes mesmo da emancipação do município de Castanhal",
+        "ano": 1924,
+        "link": "https://www.castanhais.com.br/"
+    },
+    {
+        "nome": "Sport Club do Recife",
+        "descricao": "Um dos maiores clubes do Nordeste, campeão brasileiro de 1987 e da Copa do Brasil de 2008.",
+        "ano": 1905,
+        "link": "https://sportrecife.com.br/o-clube/historia/"
+    },
+    {
+        "nome": "Esporte Clube Bahia",
+        "descricao": "Primeiro campeão brasileiro em 1959 e bicampeão em 1988, é um dos clubes mais populares do Nordeste.",
+        "ano": 1931,
+        "link": "https://www.esporteclubebahia.com.br/o-clube/"
+    },
+    {
+        "nome": "Esporte Clube Vitória",
+        "descricao": "Grande rival do Bahia, conhecido como Leão da Barra, possui uma das melhores divisões de base do Brasil.",
+        "ano": 1899,
+        "link": "https://ecvitoria.com.br/o-clube/"
+    },
+    {
+        "nome": "Ceará Sporting Club",
+        "descricao": "Conhecido como Vozão, é um dos clubes mais tradicionais do Ceará, com uma torcida apaixonada.",
+        "ano": 1914,
+        "link": "https://cearasc.com/o-clube/historia/"
+    },
+    {
+        "nome": "Fortaleza Esporte Clube",
+        "descricao": "Apelidado de Leão do Pici, é um clube em ascensão no cenário nacional, com participações em competições sul-americanas.",
+        "ano": 1918,
+        "link": "https://fortaleza1918.com.br/o-clube/historia/"
+    },
+    {
+        "nome": "Santa Cruz Futebol Clube",
+        "descricao": "Conhecido como 'O Mais Querido', o Santa Cruz possui uma das torcidas mais apaixonadas do Brasil.",
+        "ano": 1914,
+        "link": "https://www.santacruzpe.com.br/historia/"
+    },
+    {
+        "nome": "Clube Náutico Capibaribe",
+        "descricao": "O Náutico, ou Timbu, é um dos três grandes clubes de Recife, fundado às margens do Rio Capibaribe.",
+        "ano": 1901,
+        "link": "https://www.nautico-pe.com.br/o-clube/historia"
+    },
+    {
+        "nome": "Sampaio Corrêa Futebol Clube",
+        "descricao": "Maior campeão maranhense, a 'Bolívia Querida' é o único clube do estado a ter um título nacional da Série B.",
+        "ano": 1923,
+        "link": "http://sampaiocorreafc.com.br/historia/"
+    },
+    {
+        "nome": "CSA",
+        "descricao": "O Centro Sportivo Alagoano, ou Azulão do Mutange, é um dos clubes mais tradicionais de Alagoas e campeão da Série C de 2017.",
+        "ano": 1913,
+        "link": "https://csaoficial.com.br/o-clube/nossa-historia/"
+    },
+    {
+        "nome": "CRB",
+        "descricao": "O Clube de Regatas Brasil, conhecido como Galo da Pajuçara, é o maior detentor de títulos do campeonato alagoano.",
+        "ano": 1912,
+        "link": "https://crboficial.com.br/o-clube/historia"
+    },
+    {
+        "nome": "Botafogo-PB",
+        "descricao": "Conhecido como Belo, é um dos clubes mais populares da Paraíba e foi campeão da Série D em 2013.",
+        "ano": 1931,
+        "link": "https://www.botafogopb.com.br/o-belo/"
+    },
+    {
+        "nome": "ABC Futebol Clube",
+        "descricao": "O ABC de Natal é o clube com mais títulos estaduais no Brasil e uma das maiores torcidas do Rio Grande do Norte.",
+        "ano": 1915,
+        "link": "https://abcfc.com.br/o-clube/historia/"
+    },
+    {
+        "nome": "América de Natal",
+        "descricao": "O 'Mecão' é um tradicional clube potiguar, campeão da Série D de 2022 e da Copa do Nordeste de 1998.",
+        "ano": 1915,
+        "link": "https://www.americadenatal.com.br/Historia"
+    },
+    {
+        "nome": "Confiança",
+        "descricao": "O Dragão do Bairro Industrial é um dos clubes mais vitoriosos de Sergipe.",
+        "ano": 1936,
+        "link": "https://adconfianca.com.br/o-clube/"
+    },
+    {
+        "nome": "River Atlético Clube",
+        "descricao": "Maior campeão do estado do Piauí, o 'Galo Carijó' é um dos clubes mais tradicionais de Teresina.",
+        "ano": 1946,
+        "link": "https://www.riveratleticoclube.com.br/clube/historia"
+    },
+    {
+        "nome": "Manaus Futebol Clube",
+        "descricao": "Clube em ascensão no cenário nacional, o 'Gavião do Norte' foi campeão da Série D em 2019.",
+        "ano": 2013,
+        "link": "https://manausfc.com.br/historia/"
+    },
+    {
+        "nome": "Nacional-AM",
+        "descricao": "O Nacional é o maior campeão do estado do Amazonas, conhecido como 'Leão da Vila Municipal'.",
+        "ano": 1913,
+        "link": "https://nacionalfc.com.br/nossa-historia/"
+    },
+    {
+        "nome": "Rio Branco Football Club",
+        "descricao": "Conhecido como 'Estrelão', é o clube mais antigo e maior campeão do estado do Acre.",
+        "ano": 1919,
+        "link": "https://www.riobrancofc.com.br/historia"
+    },
+    {
+        "nome": "Trem Desportivo Clube",
+        "descricao": "A 'Locomotiva' é um dos clubes mais tradicionais do Amapá, com vários títulos estaduais.",
+        "ano": 1947,
+        "link": "https://www.federacaodeesportesdoamapa.com/clubes/trem-desportivo-clube"
+    },
+    {
+        "nome": "Porto Velho Esporte Clube",
+        "descricao": "Clube mais novo de Rondônia, a 'Locomotiva' já conquistou múltiplos campeonatos estaduais desde sua fundação.",
+        "ano": 2018,
+        "link": "https://www.portovelhofc.com.br/"
+    },
+    {
+        "nome": "São Raimundo Esporte Clube",
+        "descricao": "O 'Mundão' é um dos clubes mais populares de Roraima e o maior campeão estadual.",
+        "ano": 1963,
+        "link": "https://www.saoraimundo.com/p/historia.html"
+    },
+    {
+        "nome": "Tocantinópolis Esporte Clube",
+        "descricao": "Conhecido como 'Verdão do Norte', é um dos clubes mais bem-sucedidos do estado de Tocantins.",
+        "ano": 1989,
+        "link": "https://www.tocantinopolis.com.br/historia"
+    },
+    {
+        "nome": "Ferroviário Atlético Clube",
+        "descricao": "O 'Ferrão' é um tradicional clube de Fortaleza, campeão da Série D do Campeonato Brasileiro em 2018 e 2023.",
+        "ano": 1933,
+        "link": "https://www.ferroviario.com.br/historia"
+    },
+    {
+        "nome": "Moto Club de São Luís",
+        "descricao": "Conhecido como 'Papão do Norte', é um dos clubes mais tradicionais do Maranhão, com uma rica história no futebol nordestino.",
+        "ano": 1937,
+        "link": "https://motocluboficial.com.br/historia/"
+    },
+    {
+        "nome": "Campinense Clube",
+        "descricao": "A 'Raposa' de Campina Grande é um dos clubes mais vitoriosos da Paraíba e campeão da Copa do Nordeste em 2013.",
+        "ano": 1915,
+        "link": "https://campinenseclube.net.br/historia/"
+    }
+]
